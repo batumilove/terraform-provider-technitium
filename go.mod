@@ -2,7 +2,7 @@ module github.com/darkhonor/terraform-provider-technitium
 
 go 1.26.3
 
-toolchain go1.26.10
+toolchain go1.26.12
 
 require (
 	github.com/hashicorp/go-uuid v1.0.3
